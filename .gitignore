@@ -1,0 +1,5 @@
+.DS_Store
+.ipynb_checkpoints/
+
+# Dataset público de taxis de NYC (1,8 GB), demasiado grande para GitHub
+Spark/yellow_tripdata_2015-01.*
